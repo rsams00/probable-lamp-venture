@@ -1,0 +1,70 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 47% 4%; /* Deep Navy */
+    --foreground: 0 0% 100%; /* White */
+    --card: 222 47% 6%;
+    --card-foreground: 0 0% 100%;
+    --popover: 222 47% 4%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 287 75% 55%; /* Electric Purple */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 222 47% 15%; /* Navy Blue Accent */
+    --secondary-foreground: 0 0% 100%;
+    --muted: 222 47% 12%;
+    --muted-foreground: 222 20% 60%;
+    --accent: 287 75% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 222 47% 15%;
+    --input: 222 47% 15%;
+    --ring: 287 75% 55%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground transition-colors duration-500;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline font-bold uppercase tracking-tight;
+  }
+}
+
+.parallax-hero {
+  position: relative;
+  height: 200vh;
+  width: 100%;
+}
+
+.sticky-hero {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fade-in {
+  animation: fade-in 1s ease-out forwards;
+}

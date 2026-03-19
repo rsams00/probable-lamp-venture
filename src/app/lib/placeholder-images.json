@@ -1,0 +1,23 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-variant-1",
+      "description": "Purple can of soda with refreshing bubbles",
+      "imageUrl": "https://picsum.photos/seed/purple-drink/1920/1080",
+      "imageHint": "purple drink can"
+    },
+    {
+      "id": "hero-variant-2",
+      "description": "Green can of soda with citrus splash",
+      "imageUrl": "https://picsum.photos/seed/green-drink/1920/1080",
+      "imageHint": "citrus soda can"
+    },
+    {
+      "id": "hero-variant-3",
+      "description": "Orange can of soda with sunset glow",
+      "imageUrl": "https://picsum.photos/seed/orange-drink/1920/1080",
+      "imageHint": "orange soda can"
+    }
+  ]
+}
